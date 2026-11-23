@@ -4,9 +4,10 @@
 class Agyx < Formula
   desc "Run several Google Antigravity (agy) CLI profiles side by side"
   homepage "https://github.com/iamdin/agyx"
-  url "https://github.com/iamdin/agyx/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "02c395d9b12756b35a88f8a1b4b0bae93f1879eeba44a95f7f4c87da5bfd585e"
+  url "https://github.com/iamdin/agyx/archive/refs/tags/v0.2.2.tar.gz"
+  sha256 "2ada73042e6867e42b0cb658eb93ace12a8d84c5dd491d4a53dff774dba7a900"
   license "MIT"
+  conflicts_with "agyx-beta", because: "both install agyx"
 
   def install
     # The scripts find their siblings (agy shim, runtime/) by resolving their own real path, so
