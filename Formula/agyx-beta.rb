@@ -1,14 +1,12 @@
 # frozen_string_literal: true
 
-# Beta formula in the tap repository iamdin/homebrew-tap (Formula/agyx-beta.rb); the stable
-# formula stays Formula/agyx.rb.
+# Beta formula in the tap repository iamdin/homebrew-tap (Formula/agyx-beta.rb).
 class AgyxBeta < Formula
   desc "Run several Google Antigravity (agy) CLI profiles side by side"
   homepage "https://github.com/iamdin/agyx"
-  url "https://github.com/iamdin/agyx/archive/refs/tags/v0.2.0-beta.9.tar.gz"
-  sha256 "372d359d560322293f6a89ba8be20665f711f82f27a74f12af952fb82e810c36"
+  url "https://github.com/iamdin/agyx/archive/refs/tags/v0.2.4-beta.1.tar.gz"
+  sha256 "b891482c49d6c30a2b4c392c9358f0670323334a828e67b3b856b74cabfd2b22"
   license "MIT"
-
   conflicts_with "agyx", because: "both install agyx"
 
   def install
