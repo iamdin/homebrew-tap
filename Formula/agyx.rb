@@ -4,8 +4,8 @@
 class Agyx < Formula
   desc "Run several Google Antigravity (agy) CLI profiles side by side"
   homepage "https://github.com/iamdin/agyx"
-  url "https://github.com/iamdin/agyx/archive/refs/tags/v0.2.4.tar.gz"
-  sha256 "c4b21288c93473d625e791274cf0af6757ee8efa42e61690b4f5314a1c5efced"
+  url "https://github.com/iamdin/agyx/releases/download/v0.2.5/agyx-0.2.5.tar.gz"
+  sha256 "6aadb5e09ff9b3a008c4465040c275c9e75d08931448a4910e3e82b0d7f93cf1"
   license "MIT"
   conflicts_with "agyx-beta", because: "both install agyx"
 
